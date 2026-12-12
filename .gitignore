@@ -1,0 +1,8 @@
+# Entorno virtual
+.venv/
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Caché de Python
+__pycache__/
